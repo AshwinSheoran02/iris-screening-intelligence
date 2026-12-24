@@ -1981,3 +1981,10 @@ main {
   }
 }
 .aggregate{display:block;overflow:auto;color-scheme:light}
+/* Let overview panels shrink on phones narrower than 380px. */
+@media (max-width: 380px) {
+  .lab,
+  .board {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

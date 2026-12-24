@@ -6,13 +6,13 @@
 
 **Your data stays on your device.**
 
-[**Open the live demo**](https://ashwinsheoran02.github.io/iris-screening-intelligence/) &nbsp;·&nbsp; [Download the synthetic dataset](https://github.com/AshwinSheoran02/iris-screening-intelligence/raw/main/demo/IRIS_Synthetic_Dataset.xlsx) &nbsp;·&nbsp; [Privacy](PRIVACY.md) &nbsp;·&nbsp; [Test report](TEST_REPORT.md)
+[**Open the live demo**](https://ashwin.top/iris-screening-intelligence/) &nbsp;·&nbsp; [Download the synthetic dataset](https://github.com/AshwinSheoran02/iris-screening-intelligence/raw/main/demo/IRIS_Synthetic_Dataset.xlsx) &nbsp;·&nbsp; [Privacy](PRIVACY.md) &nbsp;·&nbsp; [Test report](TEST_REPORT.md)
 
 Team Token Tribe · XLRI Delhi NCR · Novartis NEST 3.0 · PS02 Baseline Screening Data Dashboard
 
 </div>
 
-[![IRIS screening overview](screenshots/Light.png)](https://ashwinsheoran02.github.io/iris-screening-intelligence/)
+[![IRIS screening overview](screenshots/Light.png)](https://ashwin.top/iris-screening-intelligence/)
 
 IRIS brings screening case report forms and laboratory transfers into one linked workspace, checks them against each other, and turns every discrepancy into a reviewable finding. It runs entirely in the browser: no account, no backend, no upload.
 
@@ -98,7 +98,7 @@ Details and limits are in [PRIVACY.md](PRIVACY.md).
 
 ## Try it
 
-1. Open the [live demo](https://ashwinsheoran02.github.io/iris-screening-intelligence/). The synthetic study is already loaded.
+1. Open the [live demo](https://ashwin.top/iris-screening-intelligence/). The synthetic study is already loaded.
 2. Drag across the timeline to select months, or select a failure reason or site cell.
 3. Select an arc of the iris to open findings of that priority, then review one and add a note.
 4. Open **Participants** and select a row for the full record.

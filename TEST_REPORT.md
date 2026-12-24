@@ -25,7 +25,7 @@ Chrome offline QA passed after adding the iris priority control, session panel a
 
 ## Published build
 
-The published build removes two reference sheets that had been copied from the organizer's workbook. Rebuilding the unmodified source reproduced the original application byte for byte, and the removed sheets are the only change to the application bundle apart from the recalculated script hash. The demonstration workbook was exported again from the published build, and its master, laboratory and metrics sheets match the original values.
+The published build removes two reference sheets that had been copied from the organizer's workbook. It also adds one style rule that stops the overview panels overflowing on phones narrower than 380 pixels. Rebuilding the unmodified source reproduced the original application byte for byte, so these two edits and the recalculated script hash are the only changes to the application. The demonstration workbook was exported again from the published build, and its master, laboratory and metrics sheets match the original values.
 
 Ran 37 automated checks in Chrome against the published files served over HTTP under the repository path. All passed. After the first page load the browser was switched offline, and every later step ran without a connection.
 
@@ -34,5 +34,18 @@ Ran 37 automated checks in Chrome against the published files served over HTTP u
 - Interaction: iris arc to High queue, timeline drag (147 records), failure reason (84), site and month filters (4), site-month cell, search, drill-down, review state, both themes.
 - Data: synthetic workbook import (848 rows, 828 lab records, 128 findings, no absent columns), CSV import, one PDF and five Excel downloads, workspace clearing.
 - Privacy: no request after page load, browser storage and cookies empty after import, no identifiers or scripts in the aggregate briefing.
-- Layout: no horizontal overflow at 390, 768, 1366, 1440 and 1920 pixels.
+- Layout: no horizontal page overflow at 320, 344, 360, 375, 390, 412, 430, 768, 1366, 1440 and 1920 pixels.
 - Standalone: `index.html` opened directly from disk with networking disabled.
+
+## Hosted website
+
+Checked the public address in a Chromium browser on 24 December 2026.
+
+- The page returned HTTP 200 over HTTPS, and the hash of the hosted script matched the locally tested build.
+- Repeated the figures, iris rendering, reason, site and month filters, site-month cell, explorer, drill-down, review, themes, privacy panel and presentation checks on the hosted page.
+- Generated the PDF, five Excel workbooks and the aggregate briefing, and checked their file signatures.
+- Imported the synthetic workbook: 848 rows, 828 lab records, 128 findings. Cleared the workspace afterwards.
+- The only network request was the page itself. A test connection made from inside the page was blocked by policy.
+- No console errors. Cookies, local storage, session storage and IndexedDB were empty.
+
+The disconnected run was performed on the same build served locally, not by interrupting the hosted page.
