@@ -10,7 +10,7 @@
 | GitHub receives ordinary web request metadata, such as IP address, browser type and time. | No imported record is sent to GitHub, Token Tribe or anyone else. |
 | Governed by GitHub's privacy statement. | Governed by where you open the file and save your exports. |
 
-To avoid contacting a web host at all, download `index.html` and open it locally.
+To avoid contacting a web host at all, download the [offline copy](demo/IRIS_Offline.zip) and open it locally.
 
 ## How imported data is handled
 

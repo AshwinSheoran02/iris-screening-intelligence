@@ -110,7 +110,7 @@ Current desktop Chrome is recommended.
 
 ### Run it offline
 
-Download [index.html](https://github.com/AshwinSheoran02/iris-screening-intelligence/raw/main/index.html) and open it in Chrome. The single file includes the application, font and libraries, so it needs no installation or connection. The hosted page also keeps working if the connection drops after it loads.
+Download [IRIS_Offline.zip](https://github.com/AshwinSheoran02/iris-screening-intelligence/raw/main/demo/IRIS_Offline.zip), unzip it and open `IRIS.html` in Chrome. It is the same file as `index.html`. The single file includes the application, font and libraries, so it needs no installation or connection. The hosted page also keeps working if the connection drops after it loads.
 
 ## Technical architecture
 
@@ -145,7 +145,7 @@ This regenerates `index.html` in the repository root and recalculates the script
 ```text
 index.html      Standalone application served by GitHub Pages
 src/            Source and build script
-demo/           Synthetic workbook and aggregate briefing
+demo/           Synthetic workbook, aggregate briefing and offline copy
 screenshots/    Interface captures
 PRIVACY.md      Data handling and limits
 TEST_REPORT.md  Checks performed and their scope

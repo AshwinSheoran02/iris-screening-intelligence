@@ -9,3 +9,4 @@ node_modules/
 tmp/
 .vscode/
 .idea/
+!demo/IRIS_Offline.zip
